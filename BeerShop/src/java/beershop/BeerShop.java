@@ -13,6 +13,9 @@ import javax.persistence.Entity;
 import javax.persistence.Id;
 import javax.persistence.NamedQueries;
 import javax.persistence.NamedQuery;
+import javax.xml.bind.annotation.XmlAccessType;
+import javax.xml.bind.annotation.XmlAccessorType;
+import javax.xml.bind.annotation.XmlRootElement;
 
 /**
  *
@@ -25,6 +28,8 @@ import javax.persistence.NamedQuery;
     @NamedQuery(name = FIND_BY_ALCOLIC_BETTER_ANALCOLIC , query = "SELECT b FROM BeerShop b WHERE b.venditeBirreAlcoliche > b.venditeBirreAnalcoliche"),
 })
 @Entity
+@XmlRootElement
+@XmlAccessorType(XmlAccessType.FIELD)
 public class BeerShop implements Serializable
 {
     public static final String FIND_ALL = "BeerShop.findAll";

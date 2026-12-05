@@ -7,8 +7,10 @@ package beershop;
 import java.util.List;
 import javax.ejb.LocalBean;
 import javax.ejb.Stateless;
+import javax.enterprise.event.Event;
 import javax.enterprise.inject.Stereotype;
 import javax.inject.Inject;
+import javax.jws.WebService;
 import javax.persistence.EntityManager;
 import javax.persistence.TypedQuery;
 
@@ -18,6 +20,7 @@ import javax.persistence.TypedQuery;
  */
 @Stateless
 @LocalBean
+@WebService
 public class BeerShopEJB implements BeerShopEJBRemote
 {
     
@@ -61,5 +64,16 @@ public class BeerShopEJB implements BeerShopEJBRemote
     public List<BeerShop> findBeerShopByBirreAnalcolicheBetterBirreAnalcoliche() {
         TypedQuery<BeerShop> query = em.createNamedQuery(BeerShop.FIND_BY_ALCOLIC_BETTER_ANALCOLIC,BeerShop.class);
         return query.getResultList();
+    }
+    
+    @Inject
+    private Event<BeerShop> event;
+    
+    public void changeNameDirector(int id,String newName)
+    {
+        BeerShop b = findById(id);
+        b.setDirettore(newName);
+        update(b);
+        event.fire(b);
     }
 }
