@@ -1,0 +1,2692 @@
+[#|2026-11-16T12:34:13.352+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[S2004]: Log output channel com.sun.messaging.jmq.util.log.SysLogHandler is disabled: no imqutil in java.library.path|#]
+
+
+[#|2026-11-16T12:34:13.368+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|
+================================================================================
+Message Queue 5.1.3
+Oracle
+Version:  5.1.3  (Build 1-a)
+Compile:  January 27 2019 1625
+
+Copyright (c) 2013, 2018 Oracle and/or its affiliates.  All rights reserved.
+================================================================================
+Java Runtime: 1.8.0_504 Ubuntu /usr/lib/jvm/java-8-openjdk-amd64/jre
+|#]
+
+
+[#|2026-11-16T12:34:13.391+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|   IMQ_HOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq
+|#]
+
+
+[#|2026-11-16T12:34:13.391+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|IMQ_VARHOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq
+|#]
+
+
+[#|2026-11-16T12:34:13.392+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|Linux 7.0.0-38-generic amd64 l3gix-Nitro-ANV15-51 (16 cpu) l3gix
+|#]
+
+
+[#|2026-11-16T12:34:13.393+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|Java Heap Size: max=485888k, current=485888k
+|#]
+
+
+[#|2026-11-16T12:34:13.393+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|Arguments: -port 7676 -name imqbroker -nobind -imqhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq -varhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq -libhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq/lib -useRmiRegistry -rmiRegistryPort 8686 -save -silent
+|#]
+
+
+[#|2026-11-16T12:34:13.394+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|JMSRA BrokerProps: imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.service.activate=jmsdirect, imq.imqcmd.password=*****, imq.jmsra.managed=true, imq.cluster.nowaitForMasterBroker=true
+|#]
+
+
+[#|2026-11-16T12:34:13.394+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|Broker Properties: imq.service.activate=jmsdirect, imq.cluster.nowaitForMasterBroker=true, imq.jmx.rmiregistry.use=true, imq.portmapper.port=7676, imq.jmsra.managed=true, imq.instancename=imqbroker, java.util.logging.ConsoleHandler.level=OFF, imq.imqcmd.password=*****, imq.jmx.rmiregistry.port=8686, imq.service.runtimeAdd=mqdirect2, imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.jmx.rmiregistry.start=false, imq.portmapper.bind=false
+|#]
+
+
+[#|2026-11-16T12:34:13.394+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|Embedded Broker 
+|#]
+
+
+[#|2026-11-16T12:34:13.419+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1522]: Create thread pool portmapper for (16, 16)(60s) service
+|#]
+
+
+[#|2026-11-16T12:34:13.443+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|imq.persist.minimizeWrites=true
+|#]
+
+
+[#|2026-11-16T12:34:13.443+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|imq.persist.file.minimizeWrites=false
+|#]
+
+
+[#|2026-11-16T12:34:13.459+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1060]: Loading persistent data...
+|#]
+
+
+[#|2026-11-16T12:34:13.459+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|Using built-in file-based persistent store: /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq/instances/imqbroker/
+|#]
+
+
+[#|2026-11-16T12:34:13.554+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|WARNING Existing file: incompleteTxnStorehas older cookie version than current version. Current version = 1. Original file version = 0
+|#]
+
+
+[#|2026-11-16T12:34:13.578+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B2219]: Broker property setting imq.persist.minimizeWritesLevel2=true will be ignored
+|#]
+
+
+[#|2026-11-16T12:34:13.604+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|WARNING [B3168]: Invalid broker address for this broker to run in cluster: Loopback IP address is not allowed in broker address mq://127.0.1.1:7676/?instName=imqbroker&brokerSessionUID=3281050329749174272&ha=false for cluster
+|#]
+
+
+[#|2026-11-16T12:34:13.604+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|WARNING [B1137]: Cluster initialization failed. Disabling the cluster service.
+|#]
+
+
+[#|2026-11-16T12:34:13.610+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1013]: Auto Creation of Queues is enabled
+|#]
+
+
+[#|2026-11-16T12:34:13.665+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|new transaction log enabled
+|#]
+
+
+[#|2026-11-16T12:34:13.665+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|sync writes to disk = false
+|#]
+
+
+[#|2026-11-16T12:34:13.665+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|logNonTransactedMsgSend = false
+|#]
+
+
+[#|2026-11-16T12:34:13.666+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|logNonTransactedMsgAck = false
+|#]
+
+
+[#|2026-11-16T12:34:13.666+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1392]: Opening transaction log with file mode rw, maximum size 10.485.760 bytes
+|#]
+
+
+[#|2026-11-16T12:34:13.703+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1136]: Processing stored transactions
+|#]
+
+
+[#|2026-11-16T12:34:13.704+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1390]: Loading of transactions has been successfully completed
+|#]
+
+
+[#|2026-11-16T12:34:13.704+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1434]: Retrieving stored destinations
+|#]
+
+
+[#|2026-11-16T12:34:13.704+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1503]: Retrieved 0 destinations from store
+|#]
+
+
+[#|2026-11-16T12:34:13.705+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1144]: Creating Dead Message Queue
+|#]
+
+
+[#|2026-11-16T12:34:13.730+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1158]: Administrator has created destination mq.sys.dmq [Queue]
+|#]
+
+
+[#|2026-11-16T12:34:13.811+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1239]: Using platform MBean server
+|#]
+
+
+[#|2026-11-16T12:34:13.848+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1234]: JMX Connector Server jmxrmi started successfully with url service:jmx:rmi://l3gix-Nitro-ANV15-51/jndi/rmi://l3gix-Nitro-ANV15-51:8686/l3gix-Nitro-ANV15-51/7676/jmxrmi
+|#]
+
+
+[#|2026-11-16T12:34:13.975+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1004]: Starting the admin service using tcp(host = *, port=0, mode=dedicated) with min threads 4 and max threads of 10 
+|#]
+
+
+[#|2026-11-16T12:34:13.975+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1227]: Using file user repository for admin service connection authentication
+|#]
+
+
+[#|2026-11-16T12:34:13.992+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1004]: Starting the jms service using tcp(host = *, port=0, mode=dedicated) with min threads 10 and max threads of 1000 
+|#]
+
+
+[#|2026-11-16T12:34:13.993+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1227]: Using file user repository for jms service connection authentication
+|#]
+
+
+[#|2026-11-16T12:34:13.996+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1004]: Starting the mqdirect2 service using in-process connections with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-11-16T12:34:13.996+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1227]: Using file user repository for mqdirect2 service connection authentication
+|#]
+
+
+[#|2026-11-16T12:34:13.998+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1004]: Starting the jmsdirect service using  with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-11-16T12:34:13.998+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1227]: Using file user repository for jmsdirect service connection authentication
+|#]
+
+
+[#|2026-11-16T12:34:14.010+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=87;_ThreadName=pool-10-thread-1;|[B1039]: Broker "imqbroker@l3gix-Nitro-ANV15-51:7676" ready.
+|#]
+
+
+[#|2026-11-16T12:36:43.542+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|[B1047]: Shutting down broker...[BrokerProcess:Thread[Thread-70,5,main]]
+|#]
+
+
+[#|2026-11-16T12:36:43.550+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|[B1077]: Broadcast good-bye to all connections ...
+|#]
+
+
+[#|2026-11-16T12:36:43.550+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|[B1078]: Flushing good-bye messages ...
+|#]
+
+
+[#|2026-11-16T12:36:43.551+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|[B1007]: Stopping Service admin with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-11-16T12:36:43.552+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|[B1007]: Stopping Service jmsdirect with protocol 
+|#]
+
+
+[#|2026-11-16T12:36:43.552+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|[B1007]: Stopping Service mqdirect2 with protocol none
+|#]
+
+
+[#|2026-11-16T12:36:43.552+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|[B1007]: Stopping Service jms with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-11-16T12:36:43.566+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|WARNING Caught exception when stopping JMX Connector Server jmxrmi:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-11-16T12:36:43.567+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|WARNING [B2138]: Caught exception when stopping JMX Agent:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-11-16T12:36:48.351+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=257;_ThreadName=Thread-70;|[B1048]: Shutdown of broker complete.
+|#]
+
+
+[#|2026-12-04T16:59:55.309+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[S2004]: Log output channel com.sun.messaging.jmq.util.log.SysLogHandler is disabled: no imqutil in java.library.path|#]
+
+
+[#|2026-12-04T16:59:55.316+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|
+================================================================================
+Message Queue 5.1.3
+Oracle
+Version:  5.1.3  (Build 1-a)
+Compile:  January 27 2019 1625
+
+Copyright (c) 2013, 2018 Oracle and/or its affiliates.  All rights reserved.
+================================================================================
+Java Runtime: 1.8.0_504 Ubuntu /usr/lib/jvm/java-8-openjdk-amd64/jre
+|#]
+
+
+[#|2026-12-04T16:59:55.327+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|   IMQ_HOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq
+|#]
+
+
+[#|2026-12-04T16:59:55.328+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|IMQ_VARHOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq
+|#]
+
+
+[#|2026-12-04T16:59:55.328+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|Linux 7.0.0-38-generic amd64 l3gix-Nitro-ANV15-51 (16 cpu) l3gix
+|#]
+
+
+[#|2026-12-04T16:59:55.328+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|Java Heap Size: max=518144k, current=518144k
+|#]
+
+
+[#|2026-12-04T16:59:55.328+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|Arguments: -port 7676 -name imqbroker -nobind -imqhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq -varhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq -libhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq/lib -useRmiRegistry -rmiRegistryPort 8686 -save -silent
+|#]
+
+
+[#|2026-12-04T16:59:55.328+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|JMSRA BrokerProps: imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.service.activate=jmsdirect, imq.imqcmd.password=*****, imq.jmsra.managed=true, imq.cluster.nowaitForMasterBroker=true
+|#]
+
+
+[#|2026-12-04T16:59:55.328+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|Broker Properties: imq.service.activate=jmsdirect, imq.cluster.nowaitForMasterBroker=true, imq.jmx.rmiregistry.use=true, imq.portmapper.port=7676, imq.jmsra.managed=true, imq.instancename=imqbroker, java.util.logging.ConsoleHandler.level=OFF, imq.imqcmd.password=*****, imq.jmx.rmiregistry.port=8686, imq.service.runtimeAdd=mqdirect2, imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.jmx.rmiregistry.start=false, imq.portmapper.bind=false
+|#]
+
+
+[#|2026-12-04T16:59:55.328+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|Embedded Broker 
+|#]
+
+
+[#|2026-12-04T16:59:55.338+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1522]: Create thread pool portmapper for (16, 16)(60s) service
+|#]
+
+
+[#|2026-12-04T16:59:55.346+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|imq.persist.minimizeWrites=true
+|#]
+
+
+[#|2026-12-04T16:59:55.346+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|imq.persist.file.minimizeWrites=false
+|#]
+
+
+[#|2026-12-04T16:59:55.355+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1060]: Loading persistent data...
+|#]
+
+
+[#|2026-12-04T16:59:55.355+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|Using built-in file-based persistent store: /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq/instances/imqbroker/
+|#]
+
+
+[#|2026-12-04T16:59:55.415+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B2219]: Broker property setting imq.persist.minimizeWritesLevel2=true will be ignored
+|#]
+
+
+[#|2026-12-04T16:59:55.425+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|WARNING [B3168]: Invalid broker address for this broker to run in cluster: Loopback IP address is not allowed in broker address mq://127.0.1.1:7676/?instName=imqbroker&brokerSessionUID=1698035462940774144&ha=false for cluster
+|#]
+
+
+[#|2026-12-04T16:59:55.425+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|WARNING [B1137]: Cluster initialization failed. Disabling the cluster service.
+|#]
+
+
+[#|2026-12-04T16:59:55.428+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1013]: Auto Creation of Queues is enabled
+|#]
+
+
+[#|2026-12-04T16:59:55.443+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|new transaction log enabled
+|#]
+
+
+[#|2026-12-04T16:59:55.444+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|sync writes to disk = false
+|#]
+
+
+[#|2026-12-04T16:59:55.444+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|logNonTransactedMsgSend = false
+|#]
+
+
+[#|2026-12-04T16:59:55.444+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|logNonTransactedMsgAck = false
+|#]
+
+
+[#|2026-12-04T16:59:55.444+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1392]: Opening transaction log with file mode rw, maximum size 10.485.760 bytes
+|#]
+
+
+[#|2026-12-04T16:59:55.448+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1270]: Processing messages from transaction log file...
+|#]
+
+
+[#|2026-12-04T16:59:55.449+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1434]: Retrieving stored destinations
+|#]
+
+
+[#|2026-12-04T16:59:55.449+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1503]: Retrieved 1 destinations from store
+|#]
+
+
+[#|2026-12-04T16:59:55.450+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1151]: Loading destination mq.sys.dmq [Queue] with 0 messages
+|#]
+
+
+[#|2026-12-04T16:59:55.450+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1152]: Loading of destination mq.sys.dmq [Queue] complete
+|#]
+
+
+[#|2026-12-04T16:59:55.455+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1136]: Processing stored transactions
+|#]
+
+
+[#|2026-12-04T16:59:55.455+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1390]: Loading of transactions has been successfully completed
+|#]
+
+
+[#|2026-12-04T16:59:55.459+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1239]: Using platform MBean server
+|#]
+
+
+[#|2026-12-04T16:59:55.472+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1234]: JMX Connector Server jmxrmi started successfully with url service:jmx:rmi://l3gix-Nitro-ANV15-51/jndi/rmi://l3gix-Nitro-ANV15-51:8686/l3gix-Nitro-ANV15-51/7676/jmxrmi
+|#]
+
+
+[#|2026-12-04T16:59:55.521+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1004]: Starting the admin service using tcp(host = *, port=0, mode=dedicated) with min threads 4 and max threads of 10 
+|#]
+
+
+[#|2026-12-04T16:59:55.521+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1227]: Using file user repository for admin service connection authentication
+|#]
+
+
+[#|2026-12-04T16:59:55.527+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1004]: Starting the jms service using tcp(host = *, port=0, mode=dedicated) with min threads 10 and max threads of 1000 
+|#]
+
+
+[#|2026-12-04T16:59:55.527+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1227]: Using file user repository for jms service connection authentication
+|#]
+
+
+[#|2026-12-04T16:59:55.528+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1004]: Starting the mqdirect2 service using in-process connections with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-04T16:59:55.528+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1227]: Using file user repository for mqdirect2 service connection authentication
+|#]
+
+
+[#|2026-12-04T16:59:55.529+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1004]: Starting the jmsdirect service using  with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-04T16:59:55.529+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1227]: Using file user repository for jmsdirect service connection authentication
+|#]
+
+
+[#|2026-12-04T16:59:55.541+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=351;_ThreadName=pool-85-thread-1;|[B1039]: Broker "imqbroker@l3gix-Nitro-ANV15-51:7676" ready.
+|#]
+
+
+[#|2026-12-04T17:06:10.643+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:06:10.662+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1132]: Auto-creating destination Topic1 [Topic] 
+|#]
+
+
+[#|2026-12-04T17:06:10.667+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1478]: Create unshared durable subscription [jms/Topic1:jms/Topic1] on destination T:Topic1
+|#]
+
+
+[#|2026-12-04T17:06:11.219+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=443;_ThreadName=__ejb-thread-pool3;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:06:11.297+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:06:11.298+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1478]: Create unshared durable subscription [jms/Topic1:jms/Topic1] on destination T:Topic1
+|#]
+
+
+[#|2026-12-04T17:07:01.025+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=452;_ThreadName=__ejb-thread-pool4;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:07:01.130+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:07:45.019+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=460;_ThreadName=__ejb-thread-pool5;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:07:45.108+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:07:47.666+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=465;_ThreadName=__ejb-thread-pool6;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:07:47.746+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:08:23.256+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=472;_ThreadName=__ejb-thread-pool7;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:08:23.356+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=176;_ThreadName=admin-listener(6);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:09:17.236+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=478;_ThreadName=__ejb-thread-pool8;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:09:17.312+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:09:17.790+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=484;_ThreadName=__ejb-thread-pool9;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:09:17.874+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:10:16.881+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=492;_ThreadName=__ejb-thread-pool10;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:10:16.953+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:10:17.445+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=494;_ThreadName=__ejb-thread-pool11;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:10:17.511+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:11:23.808+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=508;_ThreadName=__ejb-thread-pool12;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:11:23.894+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:12:19.821+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=527;_ThreadName=__ejb-thread-pool13;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:12:19.881+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=176;_ThreadName=admin-listener(6);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:14:42.675+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=542;_ThreadName=__ejb-thread-pool14;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:14:42.761+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:24:56.236+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=589;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:43440->jms:46463. Count: service=1 broker=2
+|#]
+
+
+[#|2026-12-04T17:24:56.640+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=589;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:43440->jms:46463 because "[B0061]: Client exited without closing connections". Count: service=0 broker=1
+|#]
+
+
+[#|2026-12-04T17:27:37.687+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=589;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:57890->jms:46463. Count: service=1 broker=2
+|#]
+
+
+[#|2026-12-04T17:27:38.082+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=589;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:57890->jms:46463 because "[B0061]: Client exited without closing connections". Count: service=0 broker=1
+|#]
+
+
+[#|2026-12-04T17:28:10.544+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=326;_ThreadName=__ejb-thread-pool1;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:28:10.667+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T17:28:18.020+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=589;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:35884->jms:46463. Count: service=1 broker=2
+|#]
+
+
+[#|2026-12-04T17:28:18.397+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=589;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:35884->jms:46463 because "[B0061]: Client exited without closing connections". Count: service=0 broker=1
+|#]
+
+
+[#|2026-12-04T17:29:15.375+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=376;_ThreadName=__ejb-thread-pool2;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T17:29:15.460+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|[B1047]: Shutting down broker...[BrokerProcess:Thread[Thread-122,5,main]]
+|#]
+
+
+[#|2026-12-04T17:29:15.460+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|[B1077]: Broadcast good-bye to all connections ...
+|#]
+
+
+[#|2026-12-04T17:29:15.460+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|[B1078]: Flushing good-bye messages ...
+|#]
+
+
+[#|2026-12-04T17:29:15.460+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|[B1007]: Stopping Service admin with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-04T17:29:15.460+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|[B1007]: Stopping Service jmsdirect with protocol 
+|#]
+
+
+[#|2026-12-04T17:29:15.460+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|[B1007]: Stopping Service mqdirect2 with protocol none
+|#]
+
+
+[#|2026-12-04T17:29:15.460+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|[B1007]: Stopping Service jms with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-04T17:29:15.464+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|WARNING Caught exception when stopping JMX Connector Server jmxrmi:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-04T17:29:15.465+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|WARNING [B2138]: Caught exception when stopping JMX Agent:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-04T17:29:17.878+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=633;_ThreadName=Thread-122;|[B1048]: Shutdown of broker complete.
+|#]
+
+
+[#|2026-12-04T22:09:52.200+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[S2004]: Log output channel com.sun.messaging.jmq.util.log.SysLogHandler is disabled: no imqutil in java.library.path|#]
+
+
+[#|2026-12-04T22:09:52.217+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|
+================================================================================
+Message Queue 5.1.3
+Oracle
+Version:  5.1.3  (Build 1-a)
+Compile:  January 27 2019 1625
+
+Copyright (c) 2013, 2018 Oracle and/or its affiliates.  All rights reserved.
+================================================================================
+Java Runtime: 1.8.0_504 Ubuntu /usr/lib/jvm/java-8-openjdk-amd64/jre
+|#]
+
+
+[#|2026-12-04T22:09:52.245+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|   IMQ_HOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq
+|#]
+
+
+[#|2026-12-04T22:09:52.246+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|IMQ_VARHOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq
+|#]
+
+
+[#|2026-12-04T22:09:52.246+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|Linux 7.0.0-38-generic amd64 l3gix-Nitro-ANV15-51 (16 cpu) l3gix
+|#]
+
+
+[#|2026-12-04T22:09:52.248+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|Java Heap Size: max=466432k, current=459264k
+|#]
+
+
+[#|2026-12-04T22:09:52.248+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|Arguments: -port 7676 -name imqbroker -nobind -imqhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq -varhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq -libhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq/lib -useRmiRegistry -rmiRegistryPort 8686 -save -silent
+|#]
+
+
+[#|2026-12-04T22:09:52.248+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|JMSRA BrokerProps: imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.service.activate=jmsdirect, imq.imqcmd.password=*****, imq.jmsra.managed=true, imq.cluster.nowaitForMasterBroker=true
+|#]
+
+
+[#|2026-12-04T22:09:52.248+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|Broker Properties: imq.service.activate=jmsdirect, imq.cluster.nowaitForMasterBroker=true, imq.jmx.rmiregistry.use=true, imq.portmapper.port=7676, imq.jmsra.managed=true, imq.instancename=imqbroker, java.util.logging.ConsoleHandler.level=OFF, imq.imqcmd.password=*****, imq.jmx.rmiregistry.port=8686, imq.service.runtimeAdd=mqdirect2, imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.jmx.rmiregistry.start=false, imq.portmapper.bind=false
+|#]
+
+
+[#|2026-12-04T22:09:52.249+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|Embedded Broker 
+|#]
+
+
+[#|2026-12-04T22:09:52.275+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1522]: Create thread pool portmapper for (16, 16)(60s) service
+|#]
+
+
+[#|2026-12-04T22:09:52.294+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|imq.persist.minimizeWrites=true
+|#]
+
+
+[#|2026-12-04T22:09:52.295+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|imq.persist.file.minimizeWrites=false
+|#]
+
+
+[#|2026-12-04T22:09:52.322+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1060]: Loading persistent data...
+|#]
+
+
+[#|2026-12-04T22:09:52.323+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|Using built-in file-based persistent store: /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq/instances/imqbroker/
+|#]
+
+
+[#|2026-12-04T22:09:52.531+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B2219]: Broker property setting imq.persist.minimizeWritesLevel2=true will be ignored
+|#]
+
+
+[#|2026-12-04T22:09:52.557+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|WARNING [B3168]: Invalid broker address for this broker to run in cluster: Loopback IP address is not allowed in broker address mq://127.0.1.1:7676/?instName=imqbroker&brokerSessionUID=7524848960588881408&ha=false for cluster
+|#]
+
+
+[#|2026-12-04T22:09:52.558+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|WARNING [B1137]: Cluster initialization failed. Disabling the cluster service.
+|#]
+
+
+[#|2026-12-04T22:09:52.565+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1013]: Auto Creation of Queues is enabled
+|#]
+
+
+[#|2026-12-04T22:09:52.609+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|new transaction log enabled
+|#]
+
+
+[#|2026-12-04T22:09:52.610+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|sync writes to disk = false
+|#]
+
+
+[#|2026-12-04T22:09:52.610+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|logNonTransactedMsgSend = false
+|#]
+
+
+[#|2026-12-04T22:09:52.610+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|logNonTransactedMsgAck = false
+|#]
+
+
+[#|2026-12-04T22:09:52.610+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1392]: Opening transaction log with file mode rw, maximum size 10.485.760 bytes
+|#]
+
+
+[#|2026-12-04T22:09:52.618+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1270]: Processing messages from transaction log file...
+|#]
+
+
+[#|2026-12-04T22:09:52.618+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1434]: Retrieving stored destinations
+|#]
+
+
+[#|2026-12-04T22:09:52.621+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1503]: Retrieved 2 destinations from store
+|#]
+
+
+[#|2026-12-04T22:09:52.628+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1151]: Loading destination mq.sys.dmq [Queue] with 0 messages
+|#]
+
+
+[#|2026-12-04T22:09:52.630+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1152]: Loading of destination mq.sys.dmq [Queue] complete
+|#]
+
+
+[#|2026-12-04T22:09:52.631+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1435]: Loading stored durable subscription [jms/Topic1:jms/Topic1][T:Topic1]
+|#]
+
+
+[#|2026-12-04T22:09:52.651+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1136]: Processing stored transactions
+|#]
+
+
+[#|2026-12-04T22:09:52.651+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1390]: Loading of transactions has been successfully completed
+|#]
+
+
+[#|2026-12-04T22:09:52.684+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1239]: Using platform MBean server
+|#]
+
+
+[#|2026-12-04T22:09:52.767+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1234]: JMX Connector Server jmxrmi started successfully with url service:jmx:rmi://l3gix-Nitro-ANV15-51/jndi/rmi://l3gix-Nitro-ANV15-51:8686/l3gix-Nitro-ANV15-51/7676/jmxrmi
+|#]
+
+
+[#|2026-12-04T22:09:52.911+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1004]: Starting the admin service using tcp(host = *, port=0, mode=dedicated) with min threads 4 and max threads of 10 
+|#]
+
+
+[#|2026-12-04T22:09:52.911+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1227]: Using file user repository for admin service connection authentication
+|#]
+
+
+[#|2026-12-04T22:09:52.935+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1004]: Starting the jms service using tcp(host = *, port=0, mode=dedicated) with min threads 10 and max threads of 1000 
+|#]
+
+
+[#|2026-12-04T22:09:52.936+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1227]: Using file user repository for jms service connection authentication
+|#]
+
+
+[#|2026-12-04T22:09:52.940+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1004]: Starting the mqdirect2 service using in-process connections with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-04T22:09:52.940+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1227]: Using file user repository for mqdirect2 service connection authentication
+|#]
+
+
+[#|2026-12-04T22:09:52.945+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1004]: Starting the jmsdirect service using  with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-04T22:09:52.946+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1227]: Using file user repository for jmsdirect service connection authentication
+|#]
+
+
+[#|2026-12-04T22:09:52.958+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=104;_ThreadName=pool-18-thread-1;|[B1039]: Broker "imqbroker@l3gix-Nitro-ANV15-51:7676" ready.
+|#]
+
+
+[#|2026-12-04T22:10:19.695+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:10:19.789+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1151]: Loading destination Topic1 [Topic] with 3 messages
+|#]
+
+
+[#|2026-12-04T22:10:19.803+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1152]: Loading of destination Topic1 [Topic] complete
+|#]
+
+
+[#|2026-12-04T22:11:19.786+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=232;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:39176->jms:33593. Count: service=1 broker=2
+|#]
+
+
+[#|2026-12-04T22:11:19.968+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=232;_ThreadName=Thread-jms[0];|[B1132]: Auto-creating destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-04T22:11:24.455+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=234;_ThreadName=Thread-jms[2];|[B1065]: Accepting: guest@127.0.0.1:39178->jms:33593. Count: service=2 broker=3
+|#]
+
+
+[#|2026-12-04T22:11:24.988+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=234;_ThreadName=Thread-jms[2];|[B1066]:   Closing: guest@127.0.0.1:39178->jms:33593 because "[B0061]: Client exited without closing connections". Count: service=1 broker=2
+|#]
+
+
+[#|2026-12-04T22:12:43.010+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=249;_ThreadName=__ejb-thread-pool1;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=1
+|#]
+
+
+[#|2026-12-04T22:12:43.688+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=2
+|#]
+
+
+[#|2026-12-04T22:12:51.613+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=232;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:39176->jms:33593 because "[B0061]: Client exited without closing connections". Count: service=0 broker=1
+|#]
+
+
+[#|2026-12-04T22:13:07.493+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=232;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:46314->jms:33593. Count: service=1 broker=2
+|#]
+
+
+[#|2026-12-04T22:13:09.750+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=234;_ThreadName=Thread-jms[2];|[B1065]: Accepting: guest@127.0.0.1:46326->jms:33593. Count: service=2 broker=3
+|#]
+
+
+[#|2026-12-04T22:13:10.023+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=202;_ThreadName=p: thread-pool-1; w: 5;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=4
+|#]
+
+
+[#|2026-12-04T22:13:10.268+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=234;_ThreadName=Thread-jms[2];|[B1066]:   Closing: guest@127.0.0.1:46326->jms:33593 because "[B0061]: Client exited without closing connections". Count: service=1 broker=3
+|#]
+
+
+[#|2026-12-04T22:13:31.611+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=232;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:46314->jms:33593 because "[B0061]: Client exited without closing connections". Count: service=0 broker=2
+|#]
+
+
+[#|2026-12-04T22:15:31.610+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=203;_ThreadName=MQTimer-Thread;|[B1130]: Destroying auto-created destination Topic2 [Topic] inactive for 120 seconds
+|#]
+
+
+[#|2026-12-04T22:15:31.611+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=203;_ThreadName=MQTimer-Thread;|[B1517]: Destroying destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-04T22:15:31.614+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=203;_ThreadName=MQTimer-Thread;|[B1387]: Purged 0 messages from destination Topic2 [Topic]
+|#]
+
+
+[#|2026-12-04T22:15:31.614+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=203;_ThreadName=MQTimer-Thread;|[B1159]: Destination Topic2 [Topic] has been destroyed
+|#]
+
+
+[#|2026-12-04T22:20:29.525+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=306;_ThreadName=__ejb-thread-pool2;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:20:30.086+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:20:31.302+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=326;_ThreadName=__ejb-thread-pool3;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:20:31.755+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:22:59.054+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=348;_ThreadName=__ejb-thread-pool4;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:22:59.384+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:23:09.028+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=364;_ThreadName=__ejb-thread-pool5;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:23:09.383+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:23:10.035+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=217;_ThreadName=connector-timer-proxy;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:23:10.041+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=217;_ThreadName=connector-timer-proxy;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:23:10.520+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=371;_ThreadName=__ejb-thread-pool6;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:23:10.766+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:23:21.144+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=378;_ThreadName=__ejb-thread-pool7;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:23:21.569+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:23:22.800+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=382;_ThreadName=__ejb-thread-pool8;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:23:23.111+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:23:30.311+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=389;_ThreadName=__ejb-thread-pool9;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:23:30.629+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=192;_ThreadName=admin-listener(6);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:24:18.464+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=394;_ThreadName=__ejb-thread-pool10;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:24:18.851+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:24:29.708+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=399;_ThreadName=__ejb-thread-pool11;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:24:30.024+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:25:26.498+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=407;_ThreadName=__ejb-thread-pool12;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:25:26.890+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:25:46.724+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=411;_ThreadName=__ejb-thread-pool13;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:25:46.973+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:25:56.253+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=416;_ThreadName=__ejb-thread-pool14;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:25:56.468+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:26:32.744+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=421;_ThreadName=__ejb-thread-pool15;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:26:33.062+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:26:42.802+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=426;_ThreadName=__ejb-thread-pool16;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:26:43.138+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:26:51.574+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=249;_ThreadName=__ejb-thread-pool1;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:26:51.764+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:27:51.863+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=306;_ThreadName=__ejb-thread-pool2;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:27:52.190+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:28:16.268+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=326;_ThreadName=__ejb-thread-pool3;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:28:16.500+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:28:39.483+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=348;_ThreadName=__ejb-thread-pool4;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:28:39.709+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:28:39.770+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=364;_ThreadName=__ejb-thread-pool5;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:28:43.217+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:28:43.278+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=371;_ThreadName=__ejb-thread-pool6;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:29:20.371+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:29:20.425+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=378;_ThreadName=__ejb-thread-pool7;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:29:24.594+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:29:24.649+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=382;_ThreadName=__ejb-thread-pool8;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:29:45.949+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:29:45.988+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=389;_ThreadName=__ejb-thread-pool9;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:30:49.947+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-04T22:30:49.975+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=394;_ThreadName=__ejb-thread-pool10;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:32:25.080+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=484;_ThreadName=RunLevelControllerThread-1796419944969;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T22:32:25.087+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|[B1047]: Shutting down broker...[BrokerProcess:Thread[Thread-121,5,main]]
+|#]
+
+
+[#|2026-12-04T22:32:25.087+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|[B1077]: Broadcast good-bye to all connections ...
+|#]
+
+
+[#|2026-12-04T22:32:25.087+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|[B1078]: Flushing good-bye messages ...
+|#]
+
+
+[#|2026-12-04T22:32:25.087+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|[B1007]: Stopping Service admin with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-04T22:32:25.087+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|[B1007]: Stopping Service jmsdirect with protocol 
+|#]
+
+
+[#|2026-12-04T22:32:25.087+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|[B1007]: Stopping Service mqdirect2 with protocol none
+|#]
+
+
+[#|2026-12-04T22:32:25.087+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|[B1007]: Stopping Service jms with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-04T22:32:25.092+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|WARNING Caught exception when stopping JMX Connector Server jmxrmi:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-04T22:32:25.092+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|WARNING [B2138]: Caught exception when stopping JMX Agent:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-04T22:32:27.683+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=489;_ThreadName=Thread-121;|[B1048]: Shutdown of broker complete.
+|#]
+
+
+[#|2026-12-04T22:32:46.325+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[S2004]: Log output channel com.sun.messaging.jmq.util.log.SysLogHandler is disabled: no imqutil in java.library.path|#]
+
+
+[#|2026-12-04T22:32:46.333+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|
+================================================================================
+Message Queue 5.1.3
+Oracle
+Version:  5.1.3  (Build 1-a)
+Compile:  January 27 2019 1625
+
+Copyright (c) 2013, 2018 Oracle and/or its affiliates.  All rights reserved.
+================================================================================
+Java Runtime: 1.8.0_504 Ubuntu /usr/lib/jvm/java-8-openjdk-amd64/jre
+|#]
+
+
+[#|2026-12-04T22:32:46.349+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|   IMQ_HOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq
+|#]
+
+
+[#|2026-12-04T22:32:46.349+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|IMQ_VARHOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq
+|#]
+
+
+[#|2026-12-04T22:32:46.349+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|Linux 7.0.0-38-generic amd64 l3gix-Nitro-ANV15-51 (16 cpu) l3gix
+|#]
+
+
+[#|2026-12-04T22:32:46.350+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|Java Heap Size: max=466432k, current=457216k
+|#]
+
+
+[#|2026-12-04T22:32:46.350+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|Arguments: -port 7676 -name imqbroker -nobind -imqhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq -varhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq -libhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq/lib -useRmiRegistry -rmiRegistryPort 8686 -save -silent
+|#]
+
+
+[#|2026-12-04T22:32:46.350+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|JMSRA BrokerProps: imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.service.activate=jmsdirect, imq.imqcmd.password=*****, imq.jmsra.managed=true, imq.cluster.nowaitForMasterBroker=true
+|#]
+
+
+[#|2026-12-04T22:32:46.350+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|Broker Properties: imq.service.activate=jmsdirect, imq.cluster.nowaitForMasterBroker=true, imq.jmx.rmiregistry.use=true, imq.portmapper.port=7676, imq.jmsra.managed=true, imq.instancename=imqbroker, java.util.logging.ConsoleHandler.level=OFF, imq.imqcmd.password=*****, imq.jmx.rmiregistry.port=8686, imq.service.runtimeAdd=mqdirect2, imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.jmx.rmiregistry.start=false, imq.portmapper.bind=false
+|#]
+
+
+[#|2026-12-04T22:32:46.351+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|Embedded Broker 
+|#]
+
+
+[#|2026-12-04T22:32:46.365+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1522]: Create thread pool portmapper for (16, 16)(60s) service
+|#]
+
+
+[#|2026-12-04T22:32:46.378+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|imq.persist.minimizeWrites=true
+|#]
+
+
+[#|2026-12-04T22:32:46.379+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|imq.persist.file.minimizeWrites=false
+|#]
+
+
+[#|2026-12-04T22:32:46.390+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1060]: Loading persistent data...
+|#]
+
+
+[#|2026-12-04T22:32:46.391+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|Using built-in file-based persistent store: /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq/instances/imqbroker/
+|#]
+
+
+[#|2026-12-04T22:32:46.502+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B2219]: Broker property setting imq.persist.minimizeWritesLevel2=true will be ignored
+|#]
+
+
+[#|2026-12-04T22:32:46.514+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|WARNING [B3168]: Invalid broker address for this broker to run in cluster: Loopback IP address is not allowed in broker address mq://127.0.1.1:7676/?instName=imqbroker&brokerSessionUID=6476636147670164480&ha=false for cluster
+|#]
+
+
+[#|2026-12-04T22:32:46.515+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|WARNING [B1137]: Cluster initialization failed. Disabling the cluster service.
+|#]
+
+
+[#|2026-12-04T22:32:46.518+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1013]: Auto Creation of Queues is enabled
+|#]
+
+
+[#|2026-12-04T22:32:46.537+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|new transaction log enabled
+|#]
+
+
+[#|2026-12-04T22:32:46.537+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|sync writes to disk = false
+|#]
+
+
+[#|2026-12-04T22:32:46.538+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|logNonTransactedMsgSend = false
+|#]
+
+
+[#|2026-12-04T22:32:46.538+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|logNonTransactedMsgAck = false
+|#]
+
+
+[#|2026-12-04T22:32:46.538+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1392]: Opening transaction log with file mode rw, maximum size 10.485.760 bytes
+|#]
+
+
+[#|2026-12-04T22:32:46.541+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1270]: Processing messages from transaction log file...
+|#]
+
+
+[#|2026-12-04T22:32:46.541+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1434]: Retrieving stored destinations
+|#]
+
+
+[#|2026-12-04T22:32:46.542+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1503]: Retrieved 2 destinations from store
+|#]
+
+
+[#|2026-12-04T22:32:46.546+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1151]: Loading destination mq.sys.dmq [Queue] with 0 messages
+|#]
+
+
+[#|2026-12-04T22:32:46.547+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1152]: Loading of destination mq.sys.dmq [Queue] complete
+|#]
+
+
+[#|2026-12-04T22:32:46.547+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1435]: Loading stored durable subscription [jms/Topic1:jms/Topic1][T:Topic1]
+|#]
+
+
+[#|2026-12-04T22:32:46.558+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1132]: Auto-creating destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-04T22:32:46.563+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1277]: Reconstruct message 43-127.0.1.1(b0:a7:77:bc:81:5e)-1-1796418790043 for destination Topic2 [Topic] [reroute]
+|#]
+
+
+[#|2026-12-04T22:32:46.565+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1136]: Processing stored transactions
+|#]
+
+
+[#|2026-12-04T22:32:46.565+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1390]: Loading of transactions has been successfully completed
+|#]
+
+
+[#|2026-12-04T22:32:46.570+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1239]: Using platform MBean server
+|#]
+
+
+[#|2026-12-04T22:32:46.588+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1234]: JMX Connector Server jmxrmi started successfully with url service:jmx:rmi://l3gix-Nitro-ANV15-51/jndi/rmi://l3gix-Nitro-ANV15-51:8686/l3gix-Nitro-ANV15-51/7676/jmxrmi
+|#]
+
+
+[#|2026-12-04T22:32:46.660+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1004]: Starting the admin service using tcp(host = *, port=0, mode=dedicated) with min threads 4 and max threads of 10 
+|#]
+
+
+[#|2026-12-04T22:32:46.660+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1227]: Using file user repository for admin service connection authentication
+|#]
+
+
+[#|2026-12-04T22:32:46.667+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1004]: Starting the jms service using tcp(host = *, port=0, mode=dedicated) with min threads 10 and max threads of 1000 
+|#]
+
+
+[#|2026-12-04T22:32:46.667+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1227]: Using file user repository for jms service connection authentication
+|#]
+
+
+[#|2026-12-04T22:32:46.668+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1004]: Starting the mqdirect2 service using in-process connections with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-04T22:32:46.668+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1227]: Using file user repository for mqdirect2 service connection authentication
+|#]
+
+
+[#|2026-12-04T22:32:46.670+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1004]: Starting the jmsdirect service using  with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-04T22:32:46.670+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1227]: Using file user repository for jmsdirect service connection authentication
+|#]
+
+
+[#|2026-12-04T22:32:46.674+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1039]: Broker "imqbroker@l3gix-Nitro-ANV15-51:7676" ready.
+|#]
+
+
+[#|2026-12-04T22:32:46.750+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-04T22:32:46.768+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1151]: Loading destination Topic1 [Topic] with 5 messages
+|#]
+
+
+[#|2026-12-04T22:32:46.771+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1152]: Loading of destination Topic1 [Topic] complete
+|#]
+
+
+[#|2026-12-04T22:35:32.558+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=223;_ThreadName=__ejb-thread-pool1;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-04T22:35:32.626+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|[B1047]: Shutting down broker...[BrokerProcess:Thread[Thread-70,5,main]]
+|#]
+
+
+[#|2026-12-04T22:35:32.626+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|[B1077]: Broadcast good-bye to all connections ...
+|#]
+
+
+[#|2026-12-04T22:35:32.626+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|[B1078]: Flushing good-bye messages ...
+|#]
+
+
+[#|2026-12-04T22:35:32.626+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|[B1007]: Stopping Service admin with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-04T22:35:32.626+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|[B1007]: Stopping Service jmsdirect with protocol 
+|#]
+
+
+[#|2026-12-04T22:35:32.626+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|[B1007]: Stopping Service mqdirect2 with protocol none
+|#]
+
+
+[#|2026-12-04T22:35:32.626+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|[B1007]: Stopping Service jms with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-04T22:35:32.630+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|WARNING Caught exception when stopping JMX Connector Server jmxrmi:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-04T22:35:32.630+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|WARNING [B2138]: Caught exception when stopping JMX Agent:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-04T22:35:35.006+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=230;_ThreadName=Thread-70;|[B1048]: Shutdown of broker complete.
+|#]
+
+
+[#|2026-12-05T12:04:21.497+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[S2004]: Log output channel com.sun.messaging.jmq.util.log.SysLogHandler is disabled: no imqutil in java.library.path|#]
+
+
+[#|2026-12-05T12:04:21.516+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|
+================================================================================
+Message Queue 5.1.3
+Oracle
+Version:  5.1.3  (Build 1-a)
+Compile:  January 27 2019 1625
+
+Copyright (c) 2013, 2018 Oracle and/or its affiliates.  All rights reserved.
+================================================================================
+Java Runtime: 1.8.0_504 Ubuntu /usr/lib/jvm/java-8-openjdk-amd64/jre
+|#]
+
+
+[#|2026-12-05T12:04:21.544+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|   IMQ_HOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq
+|#]
+
+
+[#|2026-12-05T12:04:21.544+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|IMQ_VARHOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq
+|#]
+
+
+[#|2026-12-05T12:04:21.545+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|Linux 7.0.0-38-generic amd64 l3gix-Nitro-ANV15-51 (16 cpu) l3gix
+|#]
+
+
+[#|2026-12-05T12:04:21.546+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|Java Heap Size: max=466432k, current=402432k
+|#]
+
+
+[#|2026-12-05T12:04:21.546+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|Arguments: -port 7676 -name imqbroker -nobind -imqhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq -varhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq -libhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq/lib -useRmiRegistry -rmiRegistryPort 8686 -save -silent
+|#]
+
+
+[#|2026-12-05T12:04:21.547+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|JMSRA BrokerProps: imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.service.activate=jmsdirect, imq.imqcmd.password=*****, imq.jmsra.managed=true, imq.cluster.nowaitForMasterBroker=true
+|#]
+
+
+[#|2026-12-05T12:04:21.547+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|Broker Properties: imq.service.activate=jmsdirect, imq.cluster.nowaitForMasterBroker=true, imq.jmx.rmiregistry.use=true, imq.portmapper.port=7676, imq.jmsra.managed=true, imq.instancename=imqbroker, java.util.logging.ConsoleHandler.level=OFF, imq.imqcmd.password=*****, imq.jmx.rmiregistry.port=8686, imq.service.runtimeAdd=mqdirect2, imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.jmx.rmiregistry.start=false, imq.portmapper.bind=false
+|#]
+
+
+[#|2026-12-05T12:04:21.547+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|Embedded Broker 
+|#]
+
+
+[#|2026-12-05T12:04:21.575+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1522]: Create thread pool portmapper for (16, 16)(60s) service
+|#]
+
+
+[#|2026-12-05T12:04:21.597+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|imq.persist.minimizeWrites=true
+|#]
+
+
+[#|2026-12-05T12:04:21.597+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|imq.persist.file.minimizeWrites=false
+|#]
+
+
+[#|2026-12-05T12:04:21.614+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1060]: Loading persistent data...
+|#]
+
+
+[#|2026-12-05T12:04:21.615+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|Using built-in file-based persistent store: /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq/instances/imqbroker/
+|#]
+
+
+[#|2026-12-05T12:04:21.857+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B2219]: Broker property setting imq.persist.minimizeWritesLevel2=true will be ignored
+|#]
+
+
+[#|2026-12-05T12:04:21.884+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|WARNING [B3168]: Invalid broker address for this broker to run in cluster: Loopback IP address is not allowed in broker address mq://127.0.1.1:7676/?instName=imqbroker&brokerSessionUID=8220655115835364352&ha=false for cluster
+|#]
+
+
+[#|2026-12-05T12:04:21.885+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|WARNING [B1137]: Cluster initialization failed. Disabling the cluster service.
+|#]
+
+
+[#|2026-12-05T12:04:21.892+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1013]: Auto Creation of Queues is enabled
+|#]
+
+
+[#|2026-12-05T12:04:21.930+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|new transaction log enabled
+|#]
+
+
+[#|2026-12-05T12:04:21.931+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|sync writes to disk = false
+|#]
+
+
+[#|2026-12-05T12:04:21.931+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|logNonTransactedMsgSend = false
+|#]
+
+
+[#|2026-12-05T12:04:21.931+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|logNonTransactedMsgAck = false
+|#]
+
+
+[#|2026-12-05T12:04:21.932+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1392]: Opening transaction log with file mode rw, maximum size 10.485.760 bytes
+|#]
+
+
+[#|2026-12-05T12:04:21.938+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1270]: Processing messages from transaction log file...
+|#]
+
+
+[#|2026-12-05T12:04:21.938+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1434]: Retrieving stored destinations
+|#]
+
+
+[#|2026-12-05T12:04:21.941+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1503]: Retrieved 3 destinations from store
+|#]
+
+
+[#|2026-12-05T12:04:21.947+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1517]: Destroying destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-05T12:04:21.948+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1151]: Loading destination Topic2 [Topic] with 0 messages
+|#]
+
+
+[#|2026-12-05T12:04:21.950+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1152]: Loading of destination Topic2 [Topic] complete
+|#]
+
+
+[#|2026-12-05T12:04:21.950+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1387]: Purged 0 messages from destination Topic2 [Topic]
+|#]
+
+
+[#|2026-12-05T12:04:21.953+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1159]: Destination Topic2 [Topic] has been destroyed
+|#]
+
+
+[#|2026-12-05T12:04:21.956+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1151]: Loading destination mq.sys.dmq [Queue] with 0 messages
+|#]
+
+
+[#|2026-12-05T12:04:21.956+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1152]: Loading of destination mq.sys.dmq [Queue] complete
+|#]
+
+
+[#|2026-12-05T12:04:21.957+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1435]: Loading stored durable subscription [jms/Topic1:jms/Topic1][T:Topic1]
+|#]
+
+
+[#|2026-12-05T12:04:21.961+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1136]: Processing stored transactions
+|#]
+
+
+[#|2026-12-05T12:04:21.961+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1390]: Loading of transactions has been successfully completed
+|#]
+
+
+[#|2026-12-05T12:04:22.008+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1239]: Using platform MBean server
+|#]
+
+
+[#|2026-12-05T12:04:22.042+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1234]: JMX Connector Server jmxrmi started successfully with url service:jmx:rmi://l3gix-Nitro-ANV15-51/jndi/rmi://l3gix-Nitro-ANV15-51:8686/l3gix-Nitro-ANV15-51/7676/jmxrmi
+|#]
+
+
+[#|2026-12-05T12:04:22.183+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1004]: Starting the admin service using tcp(host = *, port=0, mode=dedicated) with min threads 4 and max threads of 10 
+|#]
+
+
+[#|2026-12-05T12:04:22.184+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1227]: Using file user repository for admin service connection authentication
+|#]
+
+
+[#|2026-12-05T12:04:22.205+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1004]: Starting the jms service using tcp(host = *, port=0, mode=dedicated) with min threads 10 and max threads of 1000 
+|#]
+
+
+[#|2026-12-05T12:04:22.206+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1227]: Using file user repository for jms service connection authentication
+|#]
+
+
+[#|2026-12-05T12:04:22.210+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1004]: Starting the mqdirect2 service using in-process connections with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-05T12:04:22.210+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1227]: Using file user repository for mqdirect2 service connection authentication
+|#]
+
+
+[#|2026-12-05T12:04:22.213+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1004]: Starting the jmsdirect service using  with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-05T12:04:22.214+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1227]: Using file user repository for jmsdirect service connection authentication
+|#]
+
+
+[#|2026-12-05T12:04:22.228+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1039]: Broker "imqbroker@l3gix-Nitro-ANV15-51:7676" ready.
+|#]
+
+
+[#|2026-12-05T12:04:22.462+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-05T12:04:22.523+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1151]: Loading destination Topic1 [Topic] with 5 messages
+|#]
+
+
+[#|2026-12-05T12:04:22.539+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=44;_ThreadName=RunLevelControllerThread-1796468645265;|[B1152]: Loading of destination Topic1 [Topic] complete
+|#]
+
+
+[#|2026-12-05T12:04:29.022+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=200;_ThreadName=__ejb-thread-pool1;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-05T12:04:32.438+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-05T12:43:17.929+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=372;_ThreadName=__ejb-thread-pool8;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-05T12:43:18.344+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|[B1047]: Shutting down broker...[BrokerProcess:Thread[Thread-79,5,main]]
+|#]
+
+
+[#|2026-12-05T12:43:18.345+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|[B1077]: Broadcast good-bye to all connections ...
+|#]
+
+
+[#|2026-12-05T12:43:18.346+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|[B1078]: Flushing good-bye messages ...
+|#]
+
+
+[#|2026-12-05T12:43:18.346+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|[B1007]: Stopping Service admin with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-05T12:43:18.346+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|[B1007]: Stopping Service jmsdirect with protocol 
+|#]
+
+
+[#|2026-12-05T12:43:18.347+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|[B1007]: Stopping Service mqdirect2 with protocol none
+|#]
+
+
+[#|2026-12-05T12:43:18.347+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|[B1007]: Stopping Service jms with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-05T12:43:18.365+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|WARNING Caught exception when stopping JMX Connector Server jmxrmi:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-05T12:43:18.366+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|WARNING [B2138]: Caught exception when stopping JMX Agent:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-05T12:43:23.132+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=377;_ThreadName=Thread-79;|[B1048]: Shutdown of broker complete.
+|#]
+
+
+[#|2026-12-10T22:27:53.207+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[S2004]: Log output channel com.sun.messaging.jmq.util.log.SysLogHandler is disabled: no imqutil in java.library.path|#]
+
+
+[#|2026-12-10T22:27:53.219+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|
+================================================================================
+Message Queue 5.1.3
+Oracle
+Version:  5.1.3  (Build 1-a)
+Compile:  January 27 2019 1625
+
+Copyright (c) 2013, 2018 Oracle and/or its affiliates.  All rights reserved.
+================================================================================
+Java Runtime: 1.8.0_504 Ubuntu /usr/lib/jvm/java-8-openjdk-amd64/jre
+|#]
+
+
+[#|2026-12-10T22:27:53.240+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|   IMQ_HOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq
+|#]
+
+
+[#|2026-12-10T22:27:53.241+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|IMQ_VARHOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq
+|#]
+
+
+[#|2026-12-10T22:27:53.241+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|Linux 7.0.0-38-generic amd64 l3gix-Nitro-ANV15-51 (16 cpu) l3gix
+|#]
+
+
+[#|2026-12-10T22:27:53.243+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|Java Heap Size: max=466432k, current=429056k
+|#]
+
+
+[#|2026-12-10T22:27:53.243+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|Arguments: -port 7676 -name imqbroker -nobind -imqhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq -varhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq -libhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq/lib -useRmiRegistry -rmiRegistryPort 8686 -save -silent
+|#]
+
+
+[#|2026-12-10T22:27:53.243+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|JMSRA BrokerProps: imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.service.activate=jmsdirect, imq.imqcmd.password=*****, imq.jmsra.managed=true, imq.cluster.nowaitForMasterBroker=true
+|#]
+
+
+[#|2026-12-10T22:27:53.243+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|Broker Properties: imq.service.activate=jmsdirect, imq.cluster.nowaitForMasterBroker=true, imq.jmx.rmiregistry.use=true, imq.portmapper.port=7676, imq.jmsra.managed=true, imq.instancename=imqbroker, java.util.logging.ConsoleHandler.level=OFF, imq.imqcmd.password=*****, imq.jmx.rmiregistry.port=8686, imq.service.runtimeAdd=mqdirect2, imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.jmx.rmiregistry.start=false, imq.portmapper.bind=false
+|#]
+
+
+[#|2026-12-10T22:27:53.244+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|Embedded Broker 
+|#]
+
+
+[#|2026-12-10T22:27:53.264+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1522]: Create thread pool portmapper for (16, 16)(60s) service
+|#]
+
+
+[#|2026-12-10T22:27:53.279+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|imq.persist.minimizeWrites=true
+|#]
+
+
+[#|2026-12-10T22:27:53.279+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|imq.persist.file.minimizeWrites=false
+|#]
+
+
+[#|2026-12-10T22:27:53.295+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1060]: Loading persistent data...
+|#]
+
+
+[#|2026-12-10T22:27:53.296+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|Using built-in file-based persistent store: /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq/instances/imqbroker/
+|#]
+
+
+[#|2026-12-10T22:27:53.865+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B2219]: Broker property setting imq.persist.minimizeWritesLevel2=true will be ignored
+|#]
+
+
+[#|2026-12-10T22:27:53.890+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|WARNING [B3168]: Invalid broker address for this broker to run in cluster: Loopback IP address is not allowed in broker address mq://127.0.1.1:7676/?instName=imqbroker&brokerSessionUID=4557539889092278272&ha=false for cluster
+|#]
+
+
+[#|2026-12-10T22:27:53.890+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|WARNING [B1137]: Cluster initialization failed. Disabling the cluster service.
+|#]
+
+
+[#|2026-12-10T22:27:53.896+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1013]: Auto Creation of Queues is enabled
+|#]
+
+
+[#|2026-12-10T22:27:53.927+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|new transaction log enabled
+|#]
+
+
+[#|2026-12-10T22:27:53.927+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|sync writes to disk = false
+|#]
+
+
+[#|2026-12-10T22:27:53.927+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|logNonTransactedMsgSend = false
+|#]
+
+
+[#|2026-12-10T22:27:53.927+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|logNonTransactedMsgAck = false
+|#]
+
+
+[#|2026-12-10T22:27:53.928+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1392]: Opening transaction log with file mode rw, maximum size 10.485.760 bytes
+|#]
+
+
+[#|2026-12-10T22:27:53.934+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1270]: Processing messages from transaction log file...
+|#]
+
+
+[#|2026-12-10T22:27:53.934+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1434]: Retrieving stored destinations
+|#]
+
+
+[#|2026-12-10T22:27:53.936+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1503]: Retrieved 2 destinations from store
+|#]
+
+
+[#|2026-12-10T22:27:53.943+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1151]: Loading destination mq.sys.dmq [Queue] with 0 messages
+|#]
+
+
+[#|2026-12-10T22:27:53.944+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1152]: Loading of destination mq.sys.dmq [Queue] complete
+|#]
+
+
+[#|2026-12-10T22:27:53.945+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1435]: Loading stored durable subscription [jms/Topic1:jms/Topic1][T:Topic1]
+|#]
+
+
+[#|2026-12-10T22:27:53.949+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1136]: Processing stored transactions
+|#]
+
+
+[#|2026-12-10T22:27:53.950+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1390]: Loading of transactions has been successfully completed
+|#]
+
+
+[#|2026-12-10T22:27:53.973+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1239]: Using platform MBean server
+|#]
+
+
+[#|2026-12-10T22:27:53.999+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1234]: JMX Connector Server jmxrmi started successfully with url service:jmx:rmi://l3gix-Nitro-ANV15-51/jndi/rmi://l3gix-Nitro-ANV15-51:8686/l3gix-Nitro-ANV15-51/7676/jmxrmi
+|#]
+
+
+[#|2026-12-10T22:27:54.103+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1004]: Starting the admin service using tcp(host = *, port=0, mode=dedicated) with min threads 4 and max threads of 10 
+|#]
+
+
+[#|2026-12-10T22:27:54.103+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1227]: Using file user repository for admin service connection authentication
+|#]
+
+
+[#|2026-12-10T22:27:54.119+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1004]: Starting the jms service using tcp(host = *, port=0, mode=dedicated) with min threads 10 and max threads of 1000 
+|#]
+
+
+[#|2026-12-10T22:27:54.120+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1227]: Using file user repository for jms service connection authentication
+|#]
+
+
+[#|2026-12-10T22:27:54.123+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1004]: Starting the mqdirect2 service using in-process connections with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-10T22:27:54.123+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1227]: Using file user repository for mqdirect2 service connection authentication
+|#]
+
+
+[#|2026-12-10T22:27:54.126+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1004]: Starting the jmsdirect service using  with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-10T22:27:54.126+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1227]: Using file user repository for jmsdirect service connection authentication
+|#]
+
+
+[#|2026-12-10T22:27:54.136+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1039]: Broker "imqbroker@l3gix-Nitro-ANV15-51:7676" ready.
+|#]
+
+
+[#|2026-12-10T22:27:54.332+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:27:54.388+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1151]: Loading destination Topic1 [Topic] with 5 messages
+|#]
+
+
+[#|2026-12-10T22:27:54.409+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=43;_ThreadName=RunLevelControllerThread-1796938056803;|[B1152]: Loading of destination Topic1 [Topic] complete
+|#]
+
+
+[#|2026-12-10T22:29:46.378+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:29:46.715+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=213;_ThreadName=__ejb-thread-pool1;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:30:18.012+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:31:19.745+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=241;_ThreadName=__ejb-thread-pool2;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:31:20.217+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:31:29.913+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=259;_ThreadName=__ejb-thread-pool3;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:31:30.669+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:32:05.575+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=271;_ThreadName=__ejb-thread-pool4;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:32:05.994+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:39:25.137+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=299;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:49286->jms:44717. Count: service=1 broker=3
+|#]
+
+
+[#|2026-12-10T22:39:25.695+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=299;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:49286->jms:44717 because "[B0061]: Client exited without closing connections". Count: service=0 broker=2
+|#]
+
+
+[#|2026-12-10T22:40:27.386+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=313;_ThreadName=__ejb-thread-pool7;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:40:27.862+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:40:45.912+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=__ejb-thread-pool8;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:40:46.277+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:41:47.409+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=345;_ThreadName=__ejb-thread-pool9;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:41:47.772+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:42:30.599+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=365;_ThreadName=__ejb-thread-pool10;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:42:30.905+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:42:31.146+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=370;_ThreadName=__ejb-thread-pool11;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:42:47.319+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:42:47.498+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=372;_ThreadName=__ejb-thread-pool12;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:43:09.678+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:43:09.851+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=378;_ThreadName=__ejb-thread-pool13;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:43:11.272+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=69;_ThreadName=admin-listener(3);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:43:11.443+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=381;_ThreadName=__ejb-thread-pool14;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:43:36.428+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:43:36.570+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=387;_ThreadName=__ejb-thread-pool15;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:47:13.210+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:47:13.394+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=399;_ThreadName=__ejb-thread-pool16;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:48:49.679+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:48:49.825+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=259;_ThreadName=__ejb-thread-pool3;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:49:00.837+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=271;_ThreadName=__ejb-thread-pool4;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-10T22:49:01.159+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|[B1047]: Shutting down broker...[BrokerProcess:Thread[Thread-103,5,main]]
+|#]
+
+
+[#|2026-12-10T22:49:01.159+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|[B1077]: Broadcast good-bye to all connections ...
+|#]
+
+
+[#|2026-12-10T22:49:01.160+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|[B1078]: Flushing good-bye messages ...
+|#]
+
+
+[#|2026-12-10T22:49:01.160+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|[B1007]: Stopping Service admin with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-10T22:49:01.160+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|[B1007]: Stopping Service jmsdirect with protocol 
+|#]
+
+
+[#|2026-12-10T22:49:01.161+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|[B1007]: Stopping Service mqdirect2 with protocol none
+|#]
+
+
+[#|2026-12-10T22:49:01.161+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|[B1007]: Stopping Service jms with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-10T22:49:01.173+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|WARNING Caught exception when stopping JMX Connector Server jmxrmi:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-10T22:49:01.173+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|WARNING [B2138]: Caught exception when stopping JMX Agent:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-10T22:49:05.578+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=432;_ThreadName=Thread-103;|[B1048]: Shutdown of broker complete.
+|#]
+
+
+[#|2026-12-10T22:49:32.974+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[S2004]: Log output channel com.sun.messaging.jmq.util.log.SysLogHandler is disabled: no imqutil in java.library.path|#]
+
+
+[#|2026-12-10T22:49:32.988+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|
+================================================================================
+Message Queue 5.1.3
+Oracle
+Version:  5.1.3  (Build 1-a)
+Compile:  January 27 2019 1625
+
+Copyright (c) 2013, 2018 Oracle and/or its affiliates.  All rights reserved.
+================================================================================
+Java Runtime: 1.8.0_504 Ubuntu /usr/lib/jvm/java-8-openjdk-amd64/jre
+|#]
+
+
+[#|2026-12-10T22:49:33.012+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|   IMQ_HOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq
+|#]
+
+
+[#|2026-12-10T22:49:33.012+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|IMQ_VARHOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq
+|#]
+
+
+[#|2026-12-10T22:49:33.013+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|Linux 7.0.0-38-generic amd64 l3gix-Nitro-ANV15-51 (16 cpu) l3gix
+|#]
+
+
+[#|2026-12-10T22:49:33.014+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|Java Heap Size: max=466432k, current=458752k
+|#]
+
+
+[#|2026-12-10T22:49:33.015+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|Arguments: -port 7676 -name imqbroker -nobind -imqhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq -varhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq -libhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq/lib -useRmiRegistry -rmiRegistryPort 8686 -save -silent
+|#]
+
+
+[#|2026-12-10T22:49:33.016+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|JMSRA BrokerProps: imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.service.activate=jmsdirect, imq.imqcmd.password=*****, imq.jmsra.managed=true, imq.cluster.nowaitForMasterBroker=true
+|#]
+
+
+[#|2026-12-10T22:49:33.016+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|Broker Properties: imq.service.activate=jmsdirect, imq.cluster.nowaitForMasterBroker=true, imq.jmx.rmiregistry.use=true, imq.portmapper.port=7676, imq.jmsra.managed=true, imq.instancename=imqbroker, java.util.logging.ConsoleHandler.level=OFF, imq.imqcmd.password=*****, imq.jmx.rmiregistry.port=8686, imq.service.runtimeAdd=mqdirect2, imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.jmx.rmiregistry.start=false, imq.portmapper.bind=false
+|#]
+
+
+[#|2026-12-10T22:49:33.016+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|Embedded Broker 
+|#]
+
+
+[#|2026-12-10T22:49:33.039+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1522]: Create thread pool portmapper for (16, 16)(60s) service
+|#]
+
+
+[#|2026-12-10T22:49:33.056+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|imq.persist.minimizeWrites=true
+|#]
+
+
+[#|2026-12-10T22:49:33.057+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|imq.persist.file.minimizeWrites=false
+|#]
+
+
+[#|2026-12-10T22:49:33.073+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1060]: Loading persistent data...
+|#]
+
+
+[#|2026-12-10T22:49:33.074+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|Using built-in file-based persistent store: /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq/instances/imqbroker/
+|#]
+
+
+[#|2026-12-10T22:49:33.679+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B2219]: Broker property setting imq.persist.minimizeWritesLevel2=true will be ignored
+|#]
+
+
+[#|2026-12-10T22:49:33.702+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|WARNING [B3168]: Invalid broker address for this broker to run in cluster: Loopback IP address is not allowed in broker address mq://127.0.1.1:7676/?instName=imqbroker&brokerSessionUID=8571373057318975744&ha=false for cluster
+|#]
+
+
+[#|2026-12-10T22:49:33.702+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|WARNING [B1137]: Cluster initialization failed. Disabling the cluster service.
+|#]
+
+
+[#|2026-12-10T22:49:33.708+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1013]: Auto Creation of Queues is enabled
+|#]
+
+
+[#|2026-12-10T22:49:33.738+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|new transaction log enabled
+|#]
+
+
+[#|2026-12-10T22:49:33.739+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|sync writes to disk = false
+|#]
+
+
+[#|2026-12-10T22:49:33.739+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|logNonTransactedMsgSend = false
+|#]
+
+
+[#|2026-12-10T22:49:33.739+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|logNonTransactedMsgAck = false
+|#]
+
+
+[#|2026-12-10T22:49:33.740+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1392]: Opening transaction log with file mode rw, maximum size 10.485.760 bytes
+|#]
+
+
+[#|2026-12-10T22:49:33.744+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1270]: Processing messages from transaction log file...
+|#]
+
+
+[#|2026-12-10T22:49:33.745+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1434]: Retrieving stored destinations
+|#]
+
+
+[#|2026-12-10T22:49:33.747+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1503]: Retrieved 2 destinations from store
+|#]
+
+
+[#|2026-12-10T22:49:33.753+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1151]: Loading destination mq.sys.dmq [Queue] with 0 messages
+|#]
+
+
+[#|2026-12-10T22:49:33.754+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1152]: Loading of destination mq.sys.dmq [Queue] complete
+|#]
+
+
+[#|2026-12-10T22:49:33.754+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1435]: Loading stored durable subscription [jms/Topic1:jms/Topic1][T:Topic1]
+|#]
+
+
+[#|2026-12-10T22:49:33.759+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1136]: Processing stored transactions
+|#]
+
+
+[#|2026-12-10T22:49:33.759+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1390]: Loading of transactions has been successfully completed
+|#]
+
+
+[#|2026-12-10T22:49:33.783+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1239]: Using platform MBean server
+|#]
+
+
+[#|2026-12-10T22:49:33.811+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1234]: JMX Connector Server jmxrmi started successfully with url service:jmx:rmi://l3gix-Nitro-ANV15-51/jndi/rmi://l3gix-Nitro-ANV15-51:8686/l3gix-Nitro-ANV15-51/7676/jmxrmi
+|#]
+
+
+[#|2026-12-10T22:49:33.924+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1004]: Starting the admin service using tcp(host = *, port=0, mode=dedicated) with min threads 4 and max threads of 10 
+|#]
+
+
+[#|2026-12-10T22:49:33.924+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1227]: Using file user repository for admin service connection authentication
+|#]
+
+
+[#|2026-12-10T22:49:33.941+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1004]: Starting the jms service using tcp(host = *, port=0, mode=dedicated) with min threads 10 and max threads of 1000 
+|#]
+
+
+[#|2026-12-10T22:49:33.941+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1227]: Using file user repository for jms service connection authentication
+|#]
+
+
+[#|2026-12-10T22:49:33.945+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1004]: Starting the mqdirect2 service using in-process connections with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-10T22:49:33.945+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1227]: Using file user repository for mqdirect2 service connection authentication
+|#]
+
+
+[#|2026-12-10T22:49:33.948+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1004]: Starting the jmsdirect service using  with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-10T22:49:33.948+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1227]: Using file user repository for jmsdirect service connection authentication
+|#]
+
+
+[#|2026-12-10T22:49:33.958+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1039]: Broker "imqbroker@l3gix-Nitro-ANV15-51:7676" ready.
+|#]
+
+
+[#|2026-12-10T22:49:34.171+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:49:34.231+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1151]: Loading destination Topic1 [Topic] with 6 messages
+|#]
+
+
+[#|2026-12-10T22:49:34.249+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=41;_ThreadName=RunLevelControllerThread-1796939357174;|[B1152]: Loading of destination Topic1 [Topic] complete
+|#]
+
+
+[#|2026-12-10T22:50:08.982+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:50:38.729+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:52930->jms:36635. Count: service=1 broker=3
+|#]
+
+
+[#|2026-12-10T22:50:39.153+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=106;_ThreadName=p: thread-pool-1; w: 2;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=3 broker=4
+|#]
+
+
+[#|2026-12-10T22:50:39.176+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=106;_ThreadName=p: thread-pool-1; w: 2;|[B1132]: Auto-creating destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-10T22:50:39.277+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:52930->jms:36635 because "[B0061]: Client exited without closing connections". Count: service=0 broker=3
+|#]
+
+
+[#|2026-12-10T22:52:39.219+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=121;_ThreadName=MQTimer-Thread;|[B1130]: Destroying auto-created destination Topic2 [Topic] inactive for 120 seconds
+|#]
+
+
+[#|2026-12-10T22:52:39.219+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=121;_ThreadName=MQTimer-Thread;|[B1517]: Destroying destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-10T22:52:39.220+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=121;_ThreadName=MQTimer-Thread;|[B1387]: Purged 0 messages from destination Topic2 [Topic]
+|#]
+
+
+[#|2026-12-10T22:52:39.221+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=121;_ThreadName=MQTimer-Thread;|[B1159]: Destination Topic2 [Topic] has been destroyed
+|#]
+
+
+[#|2026-12-10T22:53:09.860+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:57566->jms:36635. Count: service=1 broker=4
+|#]
+
+
+[#|2026-12-10T22:53:10.058+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=109;_ThreadName=p: thread-pool-1; w: 5;|[B1132]: Auto-creating destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-10T22:53:10.453+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:57566->jms:36635 because "[B0061]: Client exited without closing connections". Count: service=0 broker=3
+|#]
+
+
+[#|2026-12-10T22:53:33.460+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=234;_ThreadName=__ejb-thread-pool1;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:53:34.499+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=3 broker=3
+|#]
+
+
+[#|2026-12-10T22:53:36.002+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=253;_ThreadName=__ejb-thread-pool2;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:53:36.649+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=3 broker=3
+|#]
+
+
+[#|2026-12-10T22:53:39.572+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=262;_ThreadName=__ejb-thread-pool3;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:53:39.974+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=3 broker=3
+|#]
+
+
+[#|2026-12-10T22:53:41.314+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=271;_ThreadName=__ejb-thread-pool4;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:53:41.817+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=3 broker=3
+|#]
+
+
+[#|2026-12-10T22:54:01.025+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=279;_ThreadName=__ejb-thread-pool5;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:54:01.379+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=67;_ThreadName=admin-listener(1);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=3 broker=3
+|#]
+
+
+[#|2026-12-10T22:54:21.192+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=283;_ThreadName=__ejb-thread-pool6;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:54:21.624+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=3 broker=3
+|#]
+
+
+[#|2026-12-10T22:54:36.900+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=290;_ThreadName=__ejb-thread-pool7;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:54:37.269+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=70;_ThreadName=admin-listener(4);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=3 broker=3
+|#]
+
+
+[#|2026-12-10T22:54:48.387+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:36450->jms:36635. Count: service=1 broker=4
+|#]
+
+
+[#|2026-12-10T22:54:48.608+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=105;_ThreadName=p: thread-pool-1; w: 1;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=4 broker=5
+|#]
+
+
+[#|2026-12-10T22:54:48.932+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:36450->jms:36635 because "[B0061]: Client exited without closing connections". Count: service=0 broker=4
+|#]
+
+
+[#|2026-12-10T22:56:11.816+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=299;_ThreadName=__ejb-thread-pool8;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=3 broker=3
+|#]
+
+
+[#|2026-12-10T22:56:22.529+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:35622->jms:36635. Count: service=1 broker=4
+|#]
+
+
+[#|2026-12-10T22:56:23.039+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:35622->jms:36635 because "[B0061]: Client exited without closing connections". Count: service=0 broker=3
+|#]
+
+
+[#|2026-12-10T22:57:02.314+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:36996->jms:36635. Count: service=1 broker=4
+|#]
+
+
+[#|2026-12-10T22:57:02.825+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=215;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:36996->jms:36635 because "[B0061]: Client exited without closing connections". Count: service=0 broker=3
+|#]
+
+
+[#|2026-12-10T22:57:21.746+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=324;_ThreadName=__ejb-thread-pool9;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:57:21.989+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=321;_ThreadName=RunLevelControllerThread-1796939841725;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:57:21.991+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=321;_ThreadName=RunLevelControllerThread-1796939841725;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-10T22:57:22.007+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|[B1047]: Shutting down broker...[BrokerProcess:Thread[Thread-100,5,main]]
+|#]
+
+
+[#|2026-12-10T22:57:22.007+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|[B1077]: Broadcast good-bye to all connections ...
+|#]
+
+
+[#|2026-12-10T22:57:22.007+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|[B1078]: Flushing good-bye messages ...
+|#]
+
+
+[#|2026-12-10T22:57:22.007+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|[B1007]: Stopping Service admin with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-10T22:57:22.008+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|[B1007]: Stopping Service jmsdirect with protocol 
+|#]
+
+
+[#|2026-12-10T22:57:22.009+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|[B1007]: Stopping Service mqdirect2 with protocol none
+|#]
+
+
+[#|2026-12-10T22:57:22.009+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|[B1007]: Stopping Service jms with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-10T22:57:22.019+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|WARNING Caught exception when stopping JMX Connector Server jmxrmi:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-10T22:57:22.020+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|WARNING [B2138]: Caught exception when stopping JMX Agent:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-10T22:57:27.044+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=330;_ThreadName=Thread-100;|[B1048]: Shutdown of broker complete.
+|#]
+
+
+[#|2026-12-10T22:57:44.350+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[S2004]: Log output channel com.sun.messaging.jmq.util.log.SysLogHandler is disabled: no imqutil in java.library.path|#]
+
+
+[#|2026-12-10T22:57:44.365+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|
+================================================================================
+Message Queue 5.1.3
+Oracle
+Version:  5.1.3  (Build 1-a)
+Compile:  January 27 2019 1625
+
+Copyright (c) 2013, 2018 Oracle and/or its affiliates.  All rights reserved.
+================================================================================
+Java Runtime: 1.8.0_504 Ubuntu /usr/lib/jvm/java-8-openjdk-amd64/jre
+|#]
+
+
+[#|2026-12-10T22:57:44.389+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|   IMQ_HOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq
+|#]
+
+
+[#|2026-12-10T22:57:44.389+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|IMQ_VARHOME=/home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq
+|#]
+
+
+[#|2026-12-10T22:57:44.390+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|Linux 7.0.0-38-generic amd64 l3gix-Nitro-ANV15-51 (16 cpu) l3gix
+|#]
+
+
+[#|2026-12-10T22:57:44.391+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|Java Heap Size: max=466432k, current=421376k
+|#]
+
+
+[#|2026-12-10T22:57:44.392+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|Arguments: -port 7676 -name imqbroker -nobind -imqhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq -varhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq -libhome /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/mq/lib -useRmiRegistry -rmiRegistryPort 8686 -save -silent
+|#]
+
+
+[#|2026-12-10T22:57:44.392+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|JMSRA BrokerProps: imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.service.activate=jmsdirect, imq.imqcmd.password=*****, imq.jmsra.managed=true, imq.cluster.nowaitForMasterBroker=true
+|#]
+
+
+[#|2026-12-10T22:57:44.392+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|Broker Properties: imq.service.activate=jmsdirect, imq.cluster.nowaitForMasterBroker=true, imq.jmx.rmiregistry.use=true, imq.portmapper.port=7676, imq.jmsra.managed=true, imq.instancename=imqbroker, java.util.logging.ConsoleHandler.level=OFF, imq.imqcmd.password=*****, imq.jmx.rmiregistry.port=8686, imq.service.runtimeAdd=mqdirect2, imq.cluster.dynamicChangeMasterBrokerEnabled=true, imq.jmx.rmiregistry.start=false, imq.portmapper.bind=false
+|#]
+
+
+[#|2026-12-10T22:57:44.392+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|Embedded Broker 
+|#]
+
+
+[#|2026-12-10T22:57:44.419+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1522]: Create thread pool portmapper for (16, 16)(60s) service
+|#]
+
+
+[#|2026-12-10T22:57:44.435+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|imq.persist.minimizeWrites=true
+|#]
+
+
+[#|2026-12-10T22:57:44.435+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|imq.persist.file.minimizeWrites=false
+|#]
+
+
+[#|2026-12-10T22:57:44.449+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1060]: Loading persistent data...
+|#]
+
+
+[#|2026-12-10T22:57:44.450+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|Using built-in file-based persistent store: /home/l3gix/Desktop/Programazzione-Distribuita/glassfish-5.1.0/glassfish5/glassfish/domains/domain1/imq/instances/imqbroker/
+|#]
+
+
+[#|2026-12-10T22:57:44.662+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B2219]: Broker property setting imq.persist.minimizeWritesLevel2=true will be ignored
+|#]
+
+
+[#|2026-12-10T22:57:44.680+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|WARNING [B3168]: Invalid broker address for this broker to run in cluster: Loopback IP address is not allowed in broker address mq://127.0.1.1:7676/?instName=imqbroker&brokerSessionUID=2678412945030474752&ha=false for cluster
+|#]
+
+
+[#|2026-12-10T22:57:44.681+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|WARNING [B1137]: Cluster initialization failed. Disabling the cluster service.
+|#]
+
+
+[#|2026-12-10T22:57:44.689+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1013]: Auto Creation of Queues is enabled
+|#]
+
+
+[#|2026-12-10T22:57:44.720+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|new transaction log enabled
+|#]
+
+
+[#|2026-12-10T22:57:44.721+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|sync writes to disk = false
+|#]
+
+
+[#|2026-12-10T22:57:44.721+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|logNonTransactedMsgSend = false
+|#]
+
+
+[#|2026-12-10T22:57:44.721+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|logNonTransactedMsgAck = false
+|#]
+
+
+[#|2026-12-10T22:57:44.721+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1392]: Opening transaction log with file mode rw, maximum size 10.485.760 bytes
+|#]
+
+
+[#|2026-12-10T22:57:44.725+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1270]: Processing messages from transaction log file...
+|#]
+
+
+[#|2026-12-10T22:57:44.726+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1434]: Retrieving stored destinations
+|#]
+
+
+[#|2026-12-10T22:57:44.728+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1503]: Retrieved 3 destinations from store
+|#]
+
+
+[#|2026-12-10T22:57:44.729+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1517]: Destroying destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-10T22:57:44.729+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1151]: Loading destination Topic2 [Topic] with 0 messages
+|#]
+
+
+[#|2026-12-10T22:57:44.730+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1152]: Loading of destination Topic2 [Topic] complete
+|#]
+
+
+[#|2026-12-10T22:57:44.730+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1387]: Purged 0 messages from destination Topic2 [Topic]
+|#]
+
+
+[#|2026-12-10T22:57:44.731+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1159]: Destination Topic2 [Topic] has been destroyed
+|#]
+
+
+[#|2026-12-10T22:57:44.737+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1151]: Loading destination mq.sys.dmq [Queue] with 0 messages
+|#]
+
+
+[#|2026-12-10T22:57:44.738+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1152]: Loading of destination mq.sys.dmq [Queue] complete
+|#]
+
+
+[#|2026-12-10T22:57:44.738+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1435]: Loading stored durable subscription [jms/Topic1:jms/Topic1][T:Topic1]
+|#]
+
+
+[#|2026-12-10T22:57:44.755+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1132]: Auto-creating destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-10T22:57:44.765+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1277]: Reconstruct message 13-127.0.1.1(9e:bd:2c:37:df:db)-1-1796939439181 for destination Topic2 [Topic] [reroute]
+|#]
+
+
+[#|2026-12-10T22:57:44.767+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1277]: Reconstruct message 26-127.0.1.1(9e:bd:2c:37:df:db)-1-1796939590062 for destination Topic2 [Topic] [reroute]
+|#]
+
+
+[#|2026-12-10T22:57:44.769+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1136]: Processing stored transactions
+|#]
+
+
+[#|2026-12-10T22:57:44.770+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1390]: Loading of transactions has been successfully completed
+|#]
+
+
+[#|2026-12-10T22:57:44.787+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1239]: Using platform MBean server
+|#]
+
+
+[#|2026-12-10T22:57:44.814+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1234]: JMX Connector Server jmxrmi started successfully with url service:jmx:rmi://l3gix-Nitro-ANV15-51/jndi/rmi://l3gix-Nitro-ANV15-51:8686/l3gix-Nitro-ANV15-51/7676/jmxrmi
+|#]
+
+
+[#|2026-12-10T22:57:44.925+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1004]: Starting the admin service using tcp(host = *, port=0, mode=dedicated) with min threads 4 and max threads of 10 
+|#]
+
+
+[#|2026-12-10T22:57:44.925+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1227]: Using file user repository for admin service connection authentication
+|#]
+
+
+[#|2026-12-10T22:57:44.941+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1004]: Starting the jms service using tcp(host = *, port=0, mode=dedicated) with min threads 10 and max threads of 1000 
+|#]
+
+
+[#|2026-12-10T22:57:44.941+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1227]: Using file user repository for jms service connection authentication
+|#]
+
+
+[#|2026-12-10T22:57:44.945+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1004]: Starting the mqdirect2 service using in-process connections with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-10T22:57:44.945+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1227]: Using file user repository for mqdirect2 service connection authentication
+|#]
+
+
+[#|2026-12-10T22:57:44.948+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1004]: Starting the jmsdirect service using  with min threads 0 and max threads of 0 
+|#]
+
+
+[#|2026-12-10T22:57:44.948+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1227]: Using file user repository for jmsdirect service connection authentication
+|#]
+
+
+[#|2026-12-10T22:57:44.959+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1039]: Broker "imqbroker@l3gix-Nitro-ANV15-51:7676" ready.
+|#]
+
+
+[#|2026-12-10T22:57:45.603+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:57:45.651+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1151]: Loading destination Topic1 [Topic] with 11 messages
+|#]
+
+
+[#|2026-12-10T22:57:45.662+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=42;_ThreadName=RunLevelControllerThread-1796939848415;|[B1152]: Loading of destination Topic1 [Topic] complete
+|#]
+
+
+[#|2026-12-10T22:58:15.131+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=216;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:40496->jms:42647. Count: service=1 broker=2
+|#]
+
+
+[#|2026-12-10T22:58:15.500+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=117;_ThreadName=p: thread-pool-1; w: 2;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=3
+|#]
+
+
+[#|2026-12-10T22:58:15.671+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=216;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:40496->jms:42647 because "[B0061]: Client exited without closing connections". Count: service=0 broker=2
+|#]
+
+
+[#|2026-12-10T22:59:00.626+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=227;_ThreadName=__ejb-thread-pool1;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T22:59:01.725+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T22:59:16.037+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=216;_ThreadName=Thread-jms[0];|[B1065]: Accepting: guest@127.0.0.1:60062->jms:42647. Count: service=1 broker=3
+|#]
+
+
+[#|2026-12-10T22:59:16.556+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=216;_ThreadName=Thread-jms[0];|[B1066]:   Closing: guest@127.0.0.1:60062->jms:42647 because "[B0061]: Client exited without closing connections". Count: service=0 broker=2
+|#]
+
+
+[#|2026-12-10T23:01:16.240+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=132;_ThreadName=MQTimer-Thread;|[B1130]: Destroying auto-created destination Topic2 [Topic] inactive for 120 seconds
+|#]
+
+
+[#|2026-12-10T23:01:16.240+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=132;_ThreadName=MQTimer-Thread;|[B1517]: Destroying destination Topic2 [Topic] 
+|#]
+
+
+[#|2026-12-10T23:01:16.242+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=132;_ThreadName=MQTimer-Thread;|[B1387]: Purged 0 messages from destination Topic2 [Topic]
+|#]
+
+
+[#|2026-12-10T23:01:16.251+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=132;_ThreadName=MQTimer-Thread;|[B1159]: Destination Topic2 [Topic] has been destroyed
+|#]
+
+
+[#|2026-12-10T23:04:18.262+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=272;_ThreadName=__ejb-thread-pool2;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T23:08:15.509+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=143;_ThreadName=connector-timer-proxy;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-10T23:08:15.513+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=143;_ThreadName=connector-timer-proxy;|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T23:10:06.731+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=71;_ThreadName=admin-listener(5);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T23:11:13.121+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=326;_ThreadName=__ejb-thread-pool3;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T23:12:26.342+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=68;_ThreadName=admin-listener(2);|[B1065]: Accepting: guest@127.0.1.1:0->jmsdirect:0. Count: service=2 broker=2
+|#]
+
+
+[#|2026-12-10T23:13:23.897+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=378;_ThreadName=__ejb-thread-pool4;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=1 broker=1
+|#]
+
+
+[#|2026-12-10T23:13:24.260+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=373;_ThreadName=RunLevelControllerThread-1796940803854;|[B1066]:   Closing: guest@127.0.1.1:0->jmsdirect:0 because "[B0059]: Client closed the connection". Count: service=0 broker=0
+|#]
+
+
+[#|2026-12-10T23:13:24.278+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|[B1047]: Shutting down broker...[BrokerProcess:Thread[Thread-88,5,main]]
+|#]
+
+
+[#|2026-12-10T23:13:24.279+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|[B1077]: Broadcast good-bye to all connections ...
+|#]
+
+
+[#|2026-12-10T23:13:24.279+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|[B1078]: Flushing good-bye messages ...
+|#]
+
+
+[#|2026-12-10T23:13:24.279+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|[B1007]: Stopping Service admin with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-10T23:13:24.280+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|[B1007]: Stopping Service jmsdirect with protocol 
+|#]
+
+
+[#|2026-12-10T23:13:24.280+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|[B1007]: Stopping Service mqdirect2 with protocol none
+|#]
+
+
+[#|2026-12-10T23:13:24.280+0100|INFO|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|[B1007]: Stopping Service jms with protocol tcp(host = *, port=0, mode=dedicated)
+|#]
+
+
+[#|2026-12-10T23:13:24.297+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|WARNING Caught exception when stopping JMX Connector Server jmxrmi:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-10T23:13:24.299+0100|WARNING|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|WARNING [B2138]: Caught exception when stopping JMX Agent:
+java.io.IOException: Cannot bind to URL: javax.naming.CommunicationException [Root exception is java.rmi.NoSuchObjectException: no such object in table]
+|#]
+
+
+[#|2026-12-10T23:13:28.781+0100|FORCE|5.1.3|imq.log.Logger|_ThreadID=383;_ThreadName=Thread-88;|[B1048]: Shutdown of broker complete.
+|#]
+
+

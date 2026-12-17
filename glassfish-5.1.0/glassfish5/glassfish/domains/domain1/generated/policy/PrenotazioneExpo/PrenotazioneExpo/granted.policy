@@ -1,0 +1,42 @@
+/* AUTOMATICALLY GENERATED ON Thu Dec 10 23:12:26 CET 2026*/
+/* DO NOT EDIT */
+
+grant {
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findById,ServiceEndpoint,int";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "associaEspositore,Local,int,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "incrementaInteressati,Local,int";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findAll,Remote,";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findAll,Local,";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "getSchedule,Remote,";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "creaPrenotazione,Remote,prenotaioneexpo.Archivio";
+  permission javax.security.jacc.EJBMethodPermission "Observer", "notifica,Local,prenotaioneexpo.Archivio";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findAll,ServiceEndpoint,";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findByStato,Remote,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findByNomeStand,Local,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "DataBasePopulator", "init,Local,";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "incrementaInteressati,ServiceEndpoint,int";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findByNomeStand,ServiceEndpoint,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "creaPrenotazione,ServiceEndpoint,prenotaioneexpo.Archivio";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findById,Remote,int";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findByStato,ServiceEndpoint,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "getSchedule,ServiceEndpoint,";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findByStato,Local,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findById,Local,int";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "aggiornaStato,ServiceEndpoint,int,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "associaEspositore,ServiceEndpoint,int,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "creaPrenotazione,Local,prenotaioneexpo.Archivio";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "findByNomeStand,Remote,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "getSchedule,Local,";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "incrementaInteressati,Remote,int";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "associaEspositore,Remote,int,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "aggiornaStato,Remote,int,java.lang.String";
+  permission javax.security.jacc.EJBMethodPermission "ArchivioEJB", "aggiornaStato,Local,int,java.lang.String";
+};
+
+grant      principal * * {
+  permission javax.security.jacc.EJBRoleRefPermission "Observer", "**";
+  permission javax.security.jacc.EJBRoleRefPermission "ArchivioEJB", "**";
+  permission javax.security.jacc.EJBRoleRefPermission "DataBasePopulator", "**";
+  permission javax.security.jacc.EJBRoleRefPermission "ArchivioMDB", "**";
+};
+

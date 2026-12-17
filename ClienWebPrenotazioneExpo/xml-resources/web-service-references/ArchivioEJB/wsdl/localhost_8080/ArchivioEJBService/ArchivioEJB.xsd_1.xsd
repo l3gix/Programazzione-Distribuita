@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='UTF-8'?><!-- Published by JAX-WS RI (http://jax-ws.java.net). RI's version is Metro/2.4.3 (RELEASE-2.4.3-ad3323c; 2019-01-21T17:46:06+0000) JAXWS-RI/2.3.2 JAXWS-API/2.3.2 JAXB-RI/2.3.2 JAXB-API/2.3.2 git-revision#unknown. --><xs:schema xmlns:tns="http://prenotaioneexpo/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" targetNamespace="http://prenotaioneexpo/">
+
+<xs:element name="aggiornaStato" type="tns:aggiornaStato"/>
+
+<xs:element name="aggiornaStatoResponse" type="tns:aggiornaStatoResponse"/>
+
+<xs:element name="archivio" type="tns:archivio"/>
+
+<xs:element name="associaEspositore" type="tns:associaEspositore"/>
+
+<xs:element name="associaEspositoreResponse" type="tns:associaEspositoreResponse"/>
+
+<xs:element name="creaPrenotazione" type="tns:creaPrenotazione"/>
+
+<xs:element name="creaPrenotazioneResponse" type="tns:creaPrenotazioneResponse"/>
+
+<xs:element name="findAll" type="tns:findAll"/>
+
+<xs:element name="findAllResponse" type="tns:findAllResponse"/>
+
+<xs:element name="findById" type="tns:findById"/>
+
+<xs:element name="findByIdResponse" type="tns:findByIdResponse"/>
+
+<xs:element name="findByNomeStand" type="tns:findByNomeStand"/>
+
+<xs:element name="findByNomeStandResponse" type="tns:findByNomeStandResponse"/>
+
+<xs:element name="findByStato" type="tns:findByStato"/>
+
+<xs:element name="findByStatoResponse" type="tns:findByStatoResponse"/>
+
+<xs:element name="getSchedule" type="tns:getSchedule"/>
+
+<xs:element name="getScheduleResponse" type="tns:getScheduleResponse"/>
+
+<xs:element name="incrementaInteressati" type="tns:incrementaInteressati"/>
+
+<xs:element name="incrementaInteressatiResponse" type="tns:incrementaInteressatiResponse"/>
+
+<xs:complexType name="creaPrenotazione">
+<xs:sequence>
+<xs:element name="arg0" type="tns:archivio" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="archivio">
+<xs:sequence>
+<xs:element name="id" type="xs:int"/>
+<xs:element name="nome_stand" type="xs:string" minOccurs="0"/>
+<xs:element name="posizione_expo" type="xs:string" minOccurs="0"/>
+<xs:element name="inizio_occ" type="xs:string" minOccurs="0"/>
+<xs:element name="fine_occ" type="xs:string" minOccurs="0"/>
+<xs:element name="data_prenotazione" type="xs:string" minOccurs="0"/>
+<xs:element name="stato_prenotazione" type="xs:string" minOccurs="0"/>
+<xs:element name="nome_esp" type="xs:string" minOccurs="0"/>
+<xs:element name="numero_int" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="creaPrenotazioneResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:archivio" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="associaEspositore">
+<xs:sequence>
+<xs:element name="arg0" type="xs:int"/>
+<xs:element name="arg1" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="associaEspositoreResponse">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="findById">
+<xs:sequence>
+<xs:element name="arg0" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="findByIdResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:archivio" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="findByStato">
+<xs:sequence>
+<xs:element name="arg0" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="findByStatoResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:archivio" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="aggiornaStato">
+<xs:sequence>
+<xs:element name="arg0" type="xs:int"/>
+<xs:element name="arg1" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="aggiornaStatoResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:archivio" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="incrementaInteressati">
+<xs:sequence>
+<xs:element name="arg0" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="incrementaInteressatiResponse">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getSchedule">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="getScheduleResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:archivio" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="findAll">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="findAllResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:archivio" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="findByNomeStand">
+<xs:sequence>
+<xs:element name="arg0" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="findByNomeStandResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:archivio" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+</xs:schema>
